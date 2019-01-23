@@ -1,6 +1,9 @@
 libproxydynlang
 ===============
 
+## アクティビティ図 ##
+![class design](https://github.com/siranovel/libproxydynlang/blob/master/images/actProxyDynLang.jpg)
+
 ## クラス図 ##
 ![class design](https://github.com/siranovel/libproxydynlang/blob/master/images/pkgLibProxyDynLang.jpg)
 
