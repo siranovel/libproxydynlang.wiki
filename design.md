@@ -2,7 +2,13 @@ libproxydynlang
 ===============
 
 ## アクティビティ図 ##
-![class design](https://github.com/siranovel/libproxydynlang/blob/master/images/actProxyDynLang.jpg)
+### 基本機能  ###
+![class design](https://github.com/siranovel/libproxydynlang/blob/master/images/actProxyDynLang.jpg)  
+
+### Thread  ###
+|アクティビティ図|ステートチャート図|
+|---|---|
+|![class design](https://github.com/siranovel/libproxydynlang/blob/master/images/actProxyDynLangThread.jpg)|![class design](https://github.com/siranovel/libproxydynlang/blob/master/images/stmProxyDynLangThread.jpg)|
 
 ## クラス図 ##
 ![class design](https://github.com/siranovel/libproxydynlang/blob/master/images/pkgLibProxyDynLang.jpg)
