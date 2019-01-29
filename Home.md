@@ -7,41 +7,29 @@ c言語から動的言語(perl,python,ruby等)のプログラムの中の関数�
 ## 基本機能 ##
 * init:  
     動的言語の初期化
-
 * dynFileParse:  
     動的言語ファイルのコンパイル
-
 * funccall:   
     動的ファイル内の関数を実行
-
 * classStaticMethodCall:  
     スタティックメゾッドを実行
-
 * getInstance:  
     クラスのインスタンスを生成
-
 * classObjectMethodCall:  
     インスタンスに対するメゾッドを実行
-
 * end:  
     動的言語の終了
-
 ## スレッド機能 ##
 * create:  
     スレッド生成
-
 * creates:  
     複数スレッド生成
-
 * join:  
     スレッド終了待ち
-
 * joins:  
     複数スレッド終了待ち
-
 * ThreadFuncParamFactory:  
     スレッドに渡すパラメータ構造体(基本機能使用時)の生成
-
 # パラメータおよび戻り値 #
 ## パラメータ ##
 動的言語内の関数およびメゾッドに渡すパラメータは、以下の種類です。
