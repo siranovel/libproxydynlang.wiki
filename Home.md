@@ -1,4 +1,3 @@
-ようこそlibproxydynlang wikiへ。
 # 概要 #
 c言語から動的言語(perl,python,ruby等)のプログラムの中の関数およびメゾットを呼び出すインターフェースを提供です。
 
